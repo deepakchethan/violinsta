@@ -1,7 +1,6 @@
 export class AudioManager {
   private audioContext: AudioContext | null = null;
   private gainNode: GainNode | null = null;
-  private oscillator: OscillatorNode | null = null;
 
   constructor() {
     if (typeof window !== 'undefined' && (window.AudioContext || (window as any).webkitAudioContext)) {

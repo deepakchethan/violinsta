@@ -1,5 +1,5 @@
 import React, { useState, useEffect } from 'react';
-import { drills, routines } from '../data/drills';
+import { routines } from '../data/drills';
 import { useProgress } from '../hooks/useProgress';
 import DrillCard from '../components/practice/DrillCard';
 import DrillTimer from '../components/practice/DrillTimer';

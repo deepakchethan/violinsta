@@ -1,6 +1,5 @@
 import React, { useState } from 'react';
 import { useProgress } from '../hooks/useProgress';
-import { formatMinutes } from '../utils/timer';
 import { achievements } from '../data/achievements';
 import './Progress.css';
 
