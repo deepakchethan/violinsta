@@ -1,0 +1,296 @@
+.lesson-detail-page {
+  padding-top: 90px;
+  min-height: 100vh;
+  background: var(--cream);
+}
+
+.lesson-detail-header {
+  background: var(--ivory);
+  border-bottom: 3px solid var(--burgundy);
+  padding: 2rem 3rem 3rem;
+  box-shadow: 0 4px 16px var(--shadow-subtle);
+}
+
+.back-button {
+  background: transparent;
+  border: none;
+  color: var(--burgundy);
+  font-size: 1rem;
+  font-weight: 600;
+  cursor: pointer;
+  margin-bottom: 1.5rem;
+  transition: color 0.2s, transform 0.2s;
+}
+
+.back-button:hover {
+  color: var(--burgundy-dark);
+  transform: translateX(-4px);
+}
+
+.lesson-detail-title {
+  max-width: 900px;
+  margin: 0 auto;
+}
+
+.lesson-week {
+  font-size: 0.85rem;
+  color: var(--burgundy);
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+}
+
+.lesson-detail-title h1 {
+  font-family: 'Playfair Display', serif;
+  font-size: 3.5rem;
+  font-weight: 900;
+  color: var(--burgundy-dark);
+  margin: 0.5rem 0 1rem;
+  line-height: 1.2;
+}
+
+.lesson-description {
+  font-size: 1.2rem;
+  color: var(--charcoal-soft);
+  line-height: 1.6;
+  margin-bottom: 1.5rem;
+}
+
+.lesson-meta-info {
+  display: flex;
+  gap: 2rem;
+  flex-wrap: wrap;
+}
+
+.meta-item {
+  font-size: 0.95rem;
+  font-weight: 600;
+  color: var(--charcoal);
+}
+
+.meta-item.completed {
+  color: var(--gold);
+  background: rgba(212, 175, 55, 0.15);
+  padding: 0.25rem 0.75rem;
+  border-radius: 12px;
+}
+
+.lesson-content {
+  max-width: 900px;
+  margin: 0 auto;
+  padding: 3rem 3rem 4rem;
+}
+
+.objectives-section {
+  background: var(--ivory);
+  padding: 2rem;
+  border-radius: var(--radius-lg);
+  margin-bottom: 3rem;
+  border-left: 6px solid var(--gold);
+  box-shadow: 0 4px 16px var(--shadow-subtle);
+}
+
+.objectives-section h2 {
+  font-family: 'Playfair Display', serif;
+  font-size: 1.8rem;
+  color: var(--burgundy-dark);
+  margin-bottom: 1rem;
+}
+
+.objectives-list {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+.objectives-list li {
+  padding: 0.75rem 0;
+  padding-left: 2rem;
+  position: relative;
+  color: var(--charcoal);
+  line-height: 1.6;
+}
+
+.objectives-list li::before {
+  content: '♪';
+  position: absolute;
+  left: 0;
+  color: var(--gold);
+  font-size: 1.2rem;
+  font-weight: bold;
+}
+
+.content-section {
+  background: var(--ivory);
+  padding: 2.5rem;
+  border-radius: var(--radius-lg);
+  margin-bottom: 2rem;
+  box-shadow: 0 4px 16px var(--shadow-subtle);
+}
+
+.content-section h2 {
+  font-family: 'Playfair Display', serif;
+  font-size: 2rem;
+  color: var(--burgundy-dark);
+  margin-bottom: 1.5rem;
+  padding-bottom: 1rem;
+  border-bottom: 2px solid var(--cream);
+}
+
+.section-text {
+  font-size: 1.05rem;
+  line-height: 1.8;
+  color: var(--charcoal);
+  margin-bottom: 1rem;
+}
+
+.media-container {
+  margin: 2rem 0;
+}
+
+.video-placeholder,
+.audio-placeholder {
+  background: var(--cream);
+  border: 2px dashed var(--charcoal-soft);
+  border-radius: var(--radius-md);
+  padding: 3rem 2rem;
+  text-align: center;
+  color: var(--charcoal-soft);
+}
+
+.video-placeholder {
+  min-height: 300px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+}
+
+.media-path {
+  font-family: monospace;
+  font-size: 0.85rem;
+  margin-top: 0.5rem;
+  opacity: 0.7;
+}
+
+.checklist-container {
+  margin-top: 1.5rem;
+}
+
+.checklist {
+  list-style: none;
+  padding: 0;
+  margin: 1.5rem 0 0 0;
+}
+
+.checklist-item {
+  margin-bottom: 1rem;
+}
+
+.checklist-item label {
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+  cursor: pointer;
+  padding: 1rem;
+  background: var(--cream);
+  border-radius: var(--radius-md);
+  transition: all 0.2s;
+}
+
+.checklist-item label:hover {
+  background: rgba(107, 31, 46, 0.05);
+}
+
+.checklist-item input[type="checkbox"] {
+  width: 24px;
+  height: 24px;
+  cursor: pointer;
+  accent-color: var(--burgundy);
+}
+
+.checklist-item span {
+  flex: 1;
+  font-size: 1rem;
+  color: var(--charcoal);
+  line-height: 1.5;
+}
+
+.related-drills-section {
+  background: linear-gradient(135deg, rgba(212, 175, 55, 0.08), rgba(107, 31, 46, 0.06));
+  padding: 2.5rem;
+  border-radius: var(--radius-lg);
+  margin: 3rem 0 2rem;
+  border: 2px solid var(--gold);
+}
+
+.related-drills-section h2 {
+  font-family: 'Playfair Display', serif;
+  font-size: 1.8rem;
+  color: var(--burgundy-dark);
+  margin-bottom: 1rem;
+}
+
+.related-drills-section p {
+  color: var(--charcoal-soft);
+  margin-bottom: 1.5rem;
+}
+
+.drill-tags {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.75rem;
+}
+
+.drill-tag {
+  background: var(--burgundy);
+  color: var(--ivory);
+  padding: 0.5rem 1rem;
+  border-radius: 20px;
+  font-size: 0.9rem;
+  font-weight: 600;
+}
+
+.lesson-actions {
+  text-align: center;
+  margin-top: 3rem;
+}
+
+.btn-large {
+  padding: 1.25rem 3rem;
+  font-size: 1.1rem;
+}
+
+.error-message {
+  text-align: center;
+  padding: 4rem 2rem;
+  max-width: 600px;
+  margin: 0 auto;
+}
+
+.error-message h2 {
+  font-family: 'Playfair Display', serif;
+  font-size: 2.5rem;
+  color: var(--burgundy-dark);
+  margin-bottom: 2rem;
+}
+
+@media (max-width: 768px) {
+  .lesson-detail-header {
+    padding: 2rem 1.5rem;
+  }
+
+  .lesson-detail-title h1 {
+    font-size: 2.5rem;
+  }
+
+  .lesson-content {
+    padding: 2rem 1.5rem;
+  }
+
+  .content-section,
+  .objectives-section,
+  .related-drills-section {
+    padding: 1.5rem;
+  }
+}

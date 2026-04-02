@@ -1,0 +1,206 @@
+.tool-card {
+  background: var(--ivory);
+  padding: 3rem;
+  border-radius: var(--radius-xl);
+  box-shadow: 0 8px 32px var(--shadow-medium);
+  border: 3px solid var(--burgundy);
+}
+
+.tool-card h2 {
+  font-family: 'Playfair Display', serif;
+  font-size: 2.5rem;
+  color: var(--burgundy-dark);
+  text-align: center;
+  margin-bottom: 0.5rem;
+}
+
+.tool-description {
+  text-align: center;
+  color: var(--charcoal-soft);
+  margin-bottom: 3rem;
+}
+
+.metronome-display {
+  text-align: center;
+  margin-bottom: 2rem;
+}
+
+.bpm-value {
+  font-family: 'Playfair Display', serif;
+  font-size: 6rem;
+  font-weight: 900;
+  color: var(--burgundy-dark);
+  line-height: 1;
+}
+
+.bpm-label {
+  font-size: 1.2rem;
+  color: var(--charcoal-soft);
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: 2px;
+}
+
+.beats-indicator {
+  display: flex;
+  justify-content: center;
+  gap: 1.5rem;
+  margin-bottom: 3rem;
+  padding: 2rem;
+  background: var(--cream);
+  border-radius: var(--radius-lg);
+}
+
+.beat-dot {
+  width: 40px;
+  height: 40px;
+  border-radius: 50%;
+  background: var(--charcoal-soft);
+  opacity: 0.3;
+  transition: all 0.1s;
+}
+
+.beat-dot.accent {
+  border: 3px solid var(--gold);
+}
+
+.beat-dot.active {
+  opacity: 1;
+  background: var(--burgundy);
+  transform: scale(1.2);
+  box-shadow: 0 4px 16px rgba(107, 31, 46, 0.4);
+}
+
+.beat-dot.accent.active {
+  background: var(--gold);
+  box-shadow: 0 4px 16px rgba(212, 175, 55, 0.5);
+}
+
+.control-group {
+  margin-bottom: 2rem;
+}
+
+.control-group label {
+  display: block;
+  font-weight: 700;
+  color: var(--charcoal);
+  margin-bottom: 0.75rem;
+  font-size: 1.05rem;
+}
+
+.bpm-controls {
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+}
+
+.btn-small {
+  width: 50px;
+  height: 50px;
+  background: var(--burgundy);
+  color: var(--ivory);
+  border: none;
+  border-radius: var(--radius-md);
+  font-size: 1.5rem;
+  font-weight: bold;
+  cursor: pointer;
+  transition: all 0.2s;
+}
+
+.btn-small:hover {
+  background: var(--burgundy-dark);
+  transform: scale(1.05);
+}
+
+.bpm-slider {
+  flex: 1;
+  -webkit-appearance: none;
+  appearance: none;
+  height: 12px;
+  background: var(--cream);
+  border-radius: 6px;
+  outline: none;
+}
+
+.bpm-slider::-webkit-slider-thumb {
+  -webkit-appearance: none;
+  appearance: none;
+  width: 30px;
+  height: 30px;
+  background: var(--burgundy);
+  border-radius: 50%;
+  cursor: pointer;
+  box-shadow: 0 4px 12px rgba(107, 31, 46, 0.3);
+  transition: all 0.2s;
+}
+
+.bpm-slider::-webkit-slider-thumb:hover {
+  transform: scale(1.1);
+  background: var(--burgundy-dark);
+}
+
+.bpm-slider::-moz-range-thumb {
+  width: 30px;
+  height: 30px;
+  background: var(--burgundy);
+  border: none;
+  border-radius: 50%;
+  cursor: pointer;
+  box-shadow: 0 4px 12px rgba(107, 31, 46, 0.3);
+}
+
+.time-signature-select {
+  width: 100%;
+  padding: 1rem;
+  border: 2px solid var(--burgundy);
+  border-radius: var(--radius-md);
+  background: var(--ivory);
+  font-size: 1.1rem;
+  font-weight: 600;
+  color: var(--charcoal);
+  cursor: pointer;
+  transition: all 0.2s;
+}
+
+.time-signature-select:hover {
+  border-color: var(--burgundy-dark);
+  box-shadow: 0 2px 8px var(--shadow-subtle);
+}
+
+.time-signature-select:focus {
+  outline: none;
+  box-shadow: 0 0 0 3px rgba(107, 31, 46, 0.2);
+}
+
+.metronome-actions {
+  display: flex;
+  gap: 1rem;
+  margin-top: 3rem;
+}
+
+.metronome-actions .btn {
+  flex: 1;
+}
+
+@media (max-width: 768px) {
+  .tool-card {
+    padding: 2rem 1.5rem;
+  }
+
+  .bpm-value {
+    font-size: 4rem;
+  }
+
+  .beats-indicator {
+    gap: 1rem;
+  }
+
+  .beat-dot {
+    width: 30px;
+    height: 30px;
+  }
+
+  .metronome-actions {
+    flex-direction: column;
+  }
+}

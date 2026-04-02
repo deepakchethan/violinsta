@@ -1,0 +1,92 @@
+:root {
+  --burgundy: #6B1F2E;
+  --burgundy-dark: #4A1520;
+  --burgundy-light: #8B3142;
+  --cream: #F5F1E8;
+  --ivory: #FFFEF9;
+  --gold: #D4AF37;
+  --gold-bright: #F2C849;
+  --charcoal: #2A2522;
+  --charcoal-soft: #4A433F;
+  --shadow-subtle: rgba(42, 37, 34, 0.08);
+  --shadow-medium: rgba(42, 37, 34, 0.15);
+  --shadow-heavy: rgba(42, 37, 34, 0.25);
+
+  --radius-sm: 4px;
+  --radius-md: 8px;
+  --radius-lg: 16px;
+  --radius-xl: 24px;
+
+  --staff-line: 2px solid rgba(107, 31, 46, 0.12);
+}
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: 'DM Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+  background: var(--cream);
+  color: var(--charcoal);
+  line-height: 1.6;
+  overflow-x: hidden;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+/* Decorative staff lines background */
+body::before {
+  content: '';
+  position: fixed;
+  top: 15%;
+  left: 0;
+  right: 0;
+  height: 200px;
+  background: linear-gradient(
+    to bottom,
+    transparent 0%,
+    transparent calc(20% - 1px),
+    rgba(107, 31, 46, 0.04) calc(20% - 1px),
+    rgba(107, 31, 46, 0.04) calc(20% + 1px),
+    transparent calc(20% + 1px),
+    transparent calc(40% - 1px),
+    rgba(107, 31, 46, 0.04) calc(40% - 1px),
+    rgba(107, 31, 46, 0.04) calc(40% + 1px),
+    transparent calc(40% + 1px),
+    transparent calc(60% - 1px),
+    rgba(107, 31, 46, 0.04) calc(60% - 1px),
+    rgba(107, 31, 46, 0.04) calc(60% + 1px),
+    transparent calc(60% + 1px),
+    transparent calc(80% - 1px),
+    rgba(107, 31, 46, 0.04) calc(80% - 1px),
+    rgba(107, 31, 46, 0.04) calc(80% + 1px),
+    transparent calc(80% + 1px)
+  );
+  pointer-events: none;
+  z-index: 0;
+  opacity: 0;
+  animation: fadeInStaff 1.2s 0.3s forwards;
+}
+
+@keyframes fadeInStaff {
+  to { opacity: 1; }
+}
+
+h1, h2, h3, h4, h5, h6 {
+  font-family: 'Playfair Display', serif;
+  font-weight: 700;
+  color: var(--burgundy-dark);
+}
+
+button {
+  font-family: inherit;
+  cursor: pointer;
+}
+
+#root {
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+}

@@ -1,0 +1,172 @@
+.timer-modal {
+  position: fixed;
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  background: rgba(42, 37, 34, 0.95);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  z-index: 2000;
+  opacity: 0;
+  pointer-events: none;
+  transition: opacity 0.4s;
+  backdrop-filter: blur(8px);
+}
+
+.timer-modal.active {
+  opacity: 1;
+  pointer-events: all;
+}
+
+.timer-content {
+  background: var(--ivory);
+  border-radius: var(--radius-xl);
+  padding: 3rem;
+  text-align: center;
+  max-width: 600px;
+  width: 90%;
+  box-shadow: 0 24px 64px rgba(0, 0, 0, 0.4);
+  transform: scale(0.9);
+  transition: transform 0.4s cubic-bezier(0.34, 1.56, 0.64, 1);
+  max-height: 90vh;
+  overflow-y: auto;
+}
+
+.timer-modal.active .timer-content {
+  transform: scale(1);
+}
+
+.timer-drill-name {
+  font-family: 'Playfair Display', serif;
+  font-size: 2rem;
+  font-weight: 700;
+  color: var(--burgundy-dark);
+  margin-bottom: 0.5rem;
+}
+
+.timer-category {
+  font-size: 0.9rem;
+  color: var(--charcoal-soft);
+  text-transform: uppercase;
+  letter-spacing: 1px;
+  font-weight: 600;
+  margin-bottom: 2rem;
+}
+
+.timer-display {
+  position: relative;
+  width: 280px;
+  height: 280px;
+  margin: 0 auto 2rem;
+}
+
+.timer-circle {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+}
+
+.timer-time {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  font-family: 'Playfair Display', serif;
+  font-size: 4rem;
+  font-weight: 700;
+  color: var(--burgundy-dark);
+  letter-spacing: -2px;
+}
+
+.timer-instructions {
+  text-align: left;
+  margin-bottom: 2rem;
+  padding: 1.5rem;
+  background: var(--cream);
+  border-radius: var(--radius-md);
+  border-left: 4px solid var(--gold);
+}
+
+.timer-instructions h4 {
+  font-size: 1rem;
+  color: var(--burgundy);
+  margin-bottom: 0.75rem;
+  font-weight: 700;
+}
+
+.timer-instructions ul {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+.timer-instructions li {
+  padding: 0.5rem 0;
+  padding-left: 1.5rem;
+  position: relative;
+  color: var(--charcoal);
+  font-size: 0.95rem;
+  line-height: 1.5;
+}
+
+.timer-instructions li::before {
+  content: '♪';
+  position: absolute;
+  left: 0;
+  color: var(--gold);
+  font-weight: bold;
+}
+
+.timer-controls {
+  display: flex;
+  gap: 1rem;
+  justify-content: center;
+  flex-wrap: wrap;
+}
+
+.timer-controls button {
+  padding: 1rem 2rem;
+  min-width: 120px;
+}
+
+.btn-tertiary {
+  background: var(--cream);
+  color: var(--charcoal);
+  border: 1px solid var(--charcoal-soft);
+}
+
+.btn-tertiary:hover {
+  background: var(--charcoal);
+  color: var(--cream);
+}
+
+@media (max-width: 768px) {
+  .timer-content {
+    padding: 2rem 1.5rem;
+  }
+
+  .timer-drill-name {
+    font-size: 1.5rem;
+  }
+
+  .timer-display {
+    width: 220px;
+    height: 220px;
+  }
+
+  .timer-time {
+    font-size: 3rem;
+  }
+
+  .timer-controls {
+    flex-direction: column;
+  }
+
+  .timer-controls button {
+    width: 100%;
+  }
+}
